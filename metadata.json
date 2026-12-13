@@ -1,0 +1,6 @@
+{
+  "name": "SmartCalc X",
+  "description": "Advanced scientific and mathematical calculator powered by a custom C++17 expression parser, AST evaluator, and local SQLite persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
